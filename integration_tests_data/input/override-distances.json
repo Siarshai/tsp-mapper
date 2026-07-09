@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "map_spec": {
+    "width": 1754,
+    "height": 1240,
+    "px_per_unit": 100.0
+  },
+  "tsp": {
+    "mode": "round_trip",
+    "gather_threshold": 500.0,
+    "waypoint_points": {}
+  },
+  "land_types": [
+    {
+      "id": "00000000-0000-0000-0000-000000000000",
+      "name": "Open terrain",
+      "pattern": "solid",
+      "color": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "multiplier": 1.0
+    }
+  ],
+  "line_types": [],
+  "polygons": [],
+  "lines": [],
+  "waypoints": [
+    {
+      "x": 661.5242566510173,
+      "y": 612.4514866979656,
+      "name": ""
+    },
+    {
+      "x": 656.0344287949922,
+      "y": 335.2151799687011,
+      "name": ""
+    },
+    {
+      "x": 944.2503912363068,
+      "y": 328.35289514866975,
+      "name": ""
+    },
+    {
+      "x": 944.2503912363068,
+      "y": 613.8239436619718,
+      "name": ""
+    }
+  ]
+}

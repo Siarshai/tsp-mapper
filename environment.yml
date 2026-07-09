@@ -1,0 +1,11 @@
+name: tsp-mapper
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pyqt6
+  - pyqt6-sip
+  - numpy
+  - scipy
+  - pytest
+  - click

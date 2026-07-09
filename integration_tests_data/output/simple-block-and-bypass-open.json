@@ -1,0 +1,25 @@
+{
+  "mode": "open",
+  "greedy": {
+    "distance": 3.3007802405648152,
+    "route": [
+      "W1",
+      "W2"
+    ],
+    "route_indices": [
+      0,
+      1
+    ]
+  },
+  "exhaustive": {
+    "distance": 3.3007802405648152,
+    "route": [
+      "W1",
+      "W2"
+    ],
+    "route_indices": [
+      0,
+      1
+    ]
+  }
+}

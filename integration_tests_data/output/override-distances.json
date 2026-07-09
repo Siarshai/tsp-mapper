@@ -1,0 +1,11 @@
+{
+  "mode": "gather_loop",
+  "greedy": {
+    "distance": null,
+    "route": null
+  },
+  "exhaustive": {
+    "distance": null,
+    "route": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "mode": "gather_loop",
+  "greedy": {
+    "distance": 25.42718067444514,
+    "route": [
+      "W1",
+      "W2",
+      "W3",
+      "W4",
+      "W5",
+      "W6",
+      "W7"
+    ],
+    "route_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "exhaustive": {
+    "distance": 18.9935781019894,
+    "route": [
+      "W1",
+      "W5",
+      "W7",
+      "W8",
+      "W6"
+    ],
+    "route_indices": [
+      0,
+      4,
+      6,
+      7,
+      5
+    ]
+  }
+}

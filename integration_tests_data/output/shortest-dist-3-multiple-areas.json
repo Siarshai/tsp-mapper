@@ -1,0 +1,33 @@
+{
+  "mode": "shortest_path",
+  "greedy": {
+    "distance": 25.004950567877874,
+    "route": [
+      "W1",
+      "W2",
+      "W3",
+      "W8"
+    ],
+    "route_indices": [
+      0,
+      1,
+      2,
+      7
+    ]
+  },
+  "exhaustive": {
+    "distance": 25.004950567877874,
+    "route": [
+      "W1",
+      "W2",
+      "W3",
+      "W8"
+    ],
+    "route_indices": [
+      0,
+      1,
+      2,
+      7
+    ]
+  }
+}
